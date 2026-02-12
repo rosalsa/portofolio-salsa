@@ -1,0 +1,25 @@
+# Abaikan konfigurasi database asli
+includes/db.php
+
+# Abaikan semua file di folder uploads agar repo GitHub bersih
+assets/uploads/*
+# Kecuali file .gitkeep supaya foldernya tetap kebuat di hosting
+!assets/uploads/.gitkeep
+
+# Abaikan file sampah sistem
+.DS_Store
+Thumbs.db
+
+# PENTING: Jangan upload file reset password darurat
+admin/reset.php
+
+# Abaikan database asli
+includes/db.php
+
+# Abaikan hasil upload (biar repo gak berat)
+assets/uploads/*
+!assets/uploads/.gitkeep
+
+# Abaikan file sistem
+.DS_Store
+Thumbs.db

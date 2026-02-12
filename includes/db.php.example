@@ -1,0 +1,9 @@
+<?php
+// Rename file ini jadi db.php dan isi sesuai database hosting lu
+$host = "localhost";
+$user = "username_db";
+$pass = "password_db";
+$db   = "nama_database";
+
+$conn = mysqli_connect($host, $user, $pass, $db);
+?>
